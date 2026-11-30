@@ -22,7 +22,7 @@ int main(){
     std::cin >> n;
 
     for (i=0; i<n; i++){
-        std::cout << "enter a number" std::endl;
+        std::cout << "enter a number" << std::endl;
         std::cin >> x;
         v.push_back(x);
 

@@ -10,14 +10,14 @@ int search_vector(int n, const std::vector<int>& vin){
     else{
         for(i=0; i<vin.size(); i++){
             if(vin[i]==n){
-                return i
+                return i;
             }
         }
     }
 }
 
 int main(){
-    std::vector<double> v;
+    std::vector<int> v;
     int n, i, x, search;
 
     std::cout << "how many numbers would you like to store" <<std::endl;
@@ -33,6 +33,6 @@ int main(){
 
     std::cout << "what is the number you are searching for :" << std::endl;
     std::cin >> search;
-    std::cout << "the number is at index " << search_vector(v) << " -1 if there are no values in the vector" << std::endl;
+    std::cout << "the number is at index " << search_vector(search, v) << " -1 if there are no values in the vector" << std::endl;
 
 }

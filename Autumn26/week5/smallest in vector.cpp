@@ -2,11 +2,13 @@
 #include <vector>
 
 int min_vector_element(const std::vector<double>& vin){
-    int i, smallest=vin[0], index=0;
+    int i, index=0;
+    
     if (vin.size()==0){
         return -1;
     }
     else{
+        double smallest=vin[0];
         for (i=1; i<vin.size(); i++){
             if (vin[i]<smallest){
                 smallest=vin[i];
