@@ -7,7 +7,7 @@ int main(){
     std::cin >> n;
 
     while(n != 0){
-        total=total+n
-        std::cout< "the sum so far is:" total;
+        total=total+n;
+        std::cout<< "the sum so far is:" << total << std::endl;
     }
 }
